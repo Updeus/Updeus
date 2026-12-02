@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286" role="img" aria-labelledby="hero-title hero-desc">
+<title id="hero-title">Jarod Esareesingh</title>
+<desc id="hero-desc">Applied AI, data science and web engineering. A constellation of evidence links on a navy background.</desc>
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#081323"/><stop offset=".6" stop-color="#111b33"/><stop offset="1" stop-color="#102b46"/>
+  </linearGradient>
+  <radialGradient id="aura"><stop stop-color="#275c98" stop-opacity=".6"/><stop offset="1" stop-color="#275c98" stop-opacity="0"/></radialGradient>
+  <linearGradient id="wire" x1="0" y1="1" x2="1" y2="0">
+    <stop stop-color="#555eb0"/><stop offset=".48" stop-color="#a599ff"/><stop offset="1" stop-color="#6de2ed"/>
+  </linearGradient>
+  <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0v23" fill="none" stroke="#a0c7ff" stroke-opacity=".10"/></pattern>
+  <clipPath id="bounds"><rect width="960" height="286" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+  <rect width="960" height="286" fill="url(#background)"/>
+  <ellipse cx="791" cy="136" rx="205" ry="186" fill="url(#aura)"/>
+  <path d="M548 0H960V286H548L630 143Z" fill="url(#grid)"/>
+  <path d="M592 0h368M646 286h314" fill="none" stroke="#6f9fe0" stroke-opacity=".23"/>
+  <g transform="translate(766 143)">
+    <circle r="109" fill="none" stroke="#8da7dc" stroke-opacity=".24" stroke-dasharray="2 6"/>
+    <circle r="86" fill="#0a1830" fill-opacity=".40" stroke="#7eade5" stroke-opacity=".50"/>
+    <circle r="56" fill="none" stroke="#b3c7ff" stroke-opacity=".27"/>
+    <ellipse rx="117" ry="48" transform="rotate(-27)" fill="none" stroke="url(#wire)" stroke-opacity=".66"/>
+    <ellipse rx="107" ry="46" transform="rotate(48)" fill="none" stroke="url(#wire)" stroke-opacity=".42"/>
+    <path d="M-100 35l37-58 66-12 53 45 43-44M-63-23l19 70 57 19 43-56M3-35l10 101M-44 47l100-37M3-35l56-37" fill="none" stroke="url(#wire)" stroke-width="1.8"/>
+    <g fill="#121f39" stroke="#8adfea" stroke-width="2"><circle cx="-100" cy="35" r="4"/><circle cx="-63" cy="-23" r="6"/><circle cx="56" cy="10" r="6"/><circle cx="99" cy="-34" r="4"/><circle cx="59" cy="-72" r="4"/></g>
+    <g fill="#b1a5fa"><circle cx="-44" cy="47" r="5"/><circle cx="13" cy="66" r="5"/></g>
+    <circle cx="3" cy="-35" r="12" fill="#92e7fb" fill-opacity=".2"/>
+    <circle cx="3" cy="-35" r="5.5" fill="#acfbff"/>
+    <path d="M-126 0h12m228 0h12M0-126v12m0 228v12" stroke="#9dd0ef" stroke-opacity=".55"/>
+  </g>
+  <path d="M43 235h218m-218 0v-8m218 8v-8" fill="none" stroke="#8fb7de" stroke-opacity=".48"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="47" y="110" fill="#f7fbff" font-size="62" font-weight="700">Jarod</text>
+    <text x="44" y="178" fill="#f7fbff" font-size="62" font-weight="700">Esareesingh</text>
+    <text x="47" y="215" fill="#a9ddeb" font-size="22" font-weight="600">Applied AI · Data Science · Web Engineering</text>
+  </g>
+</g>
+<rect x=".5" y=".5" width="959" height="285" rx="21.5" fill="none" stroke="#6287ad" stroke-opacity=".6"/>
+</svg>
