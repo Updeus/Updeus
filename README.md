@@ -4,7 +4,7 @@ I build applied AI systems and browser-first tools. My MSc Data Science project 
 
 ## Featured research: TTLAB Research Advisor
 
-[![Explore TTLAB Research Advisor](https://img.shields.io/badge/TTLAB-Explore_the_project-2563eb?style=for-the-badge)](https://github.com/Updeus/ttlab-research-advisor)
+[![Explore TTLAB Research Advisor](https://img.shields.io/badge/TTLAB-Explore_the_project-2563eb?style=for-the-badge)](https://github.com/Updeus/ttlab-research-advisor) [![Platform CI](https://github.com/Updeus/ttlab-research-advisor/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Updeus/ttlab-research-advisor/actions/workflows/ci.yml)
 
 **A research platform that turns a publication archive into a searchable, evidence-linked collection.** Ask a question about the literature and follow the answer back to the paper, page or section, and supporting excerpt.
 
@@ -15,6 +15,16 @@ I build applied AI systems and browser-first tools. My MSc Data Science project 
 **Stack:** Python, FastAPI, React, TypeScript, PyMuPDF and Sentence Transformers.
 
 [Source code](https://github.com/Updeus/ttlab-research-advisor) · [Research methodology](https://github.com/Updeus/ttlab-research-advisor/blob/main/docs/METHODOLOGY.md) · [Thesis source](https://github.com/Updeus/ttlab-research-advisor/tree/main/thesis)
+
+### See how an idea links back to the literature
+
+This Idea Generator walkthrough uses synthetic data. The interface separates a suggested thesis direction from the supporting evidence and lets the reader open the cited source page.
+
+<a href="https://github.com/Updeus/ttlab-research-advisor/blob/ec330119ca60bc02bc487285ad81f6d4a5476b97/thesis/figures/screenshots/idea-generator-current.png">
+  <img src="https://raw.githubusercontent.com/Updeus/ttlab-research-advisor/ec330119ca60bc02bc487285ad81f6d4a5476b97/thesis/figures/screenshots/idea-generator-current.png" width="340" alt="Synthetic TTLAB Idea Generator example showing a thesis idea card with source citations and page references. Click to open the full-size screenshot." />
+</a>
+
+[Full-size demo](https://github.com/Updeus/ttlab-research-advisor/blob/ec330119ca60bc02bc487285ad81f6d4a5476b97/thesis/figures/screenshots/idea-generator-current.png) · [Demo data provenance](https://github.com/Updeus/ttlab-research-advisor/blob/ec330119ca60bc02bc487285ad81f6d4a5476b97/thesis/figures/screenshots/governance-capture-manifest.json)
 
 ## Also building: Baabaa Sheep Tools
 
